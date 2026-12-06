@@ -8,7 +8,7 @@ jobs:
     build:
         runs-on: ubuntu-latest
         env:
-            APP_name: payment-service
+            APP_NAME: payment-service
             NODE_ENV: production
         steps:
             - name: show application name
